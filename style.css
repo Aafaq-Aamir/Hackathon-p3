@@ -1,0 +1,126 @@
+/* Import modern font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ===== CONTAINERS ===== */
+.login-box, .card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    color: #0e0c0c;
+    padding: 30px;
+    border-radius: 16px;
+    width: 360px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.18);
+    animation: fadeIn 0.8s ease;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    position: absolute;
+    top: 25px;
+    color: #4e3b3b;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* ===== INPUTS ===== */
+input, select, textarea {
+    width: 100%;
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1a213f;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background: linear-gradient(135deg, #667eea, #5a67d8);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(102, 126, 234, 0.4);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* ===== UTILS ===== */
+.hidden {
+    display: none;
+}
+
+.note {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #777;
+    text-align: center;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+    .login-box, .card {
+        width: 90%;
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}
